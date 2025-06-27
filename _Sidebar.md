@@ -1,1 +1,1 @@
-Proof of concept
+[Go back to home.](https://github.com/jolanValteau/KnightClub/wiki/Home)
