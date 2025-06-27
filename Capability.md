@@ -1,4 +1,4 @@
 Attaque rapide.
 Attaque chargé.
 Ultimate
-Bloquage (endurance)
+Bloquage (avec système d'endurance)
