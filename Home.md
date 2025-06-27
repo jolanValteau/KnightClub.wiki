@@ -3,22 +3,22 @@
 ## 3C
 [Character](https://github.com/jolanValteau/KnightClub/wiki/Character)
 
-Camera: 
+[Camera](https://github.com/jolanValteau/KnightClub/wiki/Camera)
 
-Controller: 
+[Controller](https://github.com/jolanValteau/KnightClub/wiki/Controller)
 
 ***
 
 ## Gameplay
 
-Capability: 
+[Capability](https://github.com/jolanValteau/KnightClub/wiki/Capability)
 
-State System:
+[State System](https://github.com/jolanValteau/KnightClub/wiki/State-System)
 
-Gamemode system:
+[Gamemode system](https://github.com/jolanValteau/KnightClub/wiki/Gamemode-system)
 
-Level: 
+[Level](https://github.com/jolanValteau/KnightClub/wiki/Level)
 
-Sound: 
+[Sound](https://github.com/jolanValteau/KnightClub/wiki/Sound)
 
-UI: 
+[UI](https://github.com/jolanValteau/KnightClub/wiki/UI)
