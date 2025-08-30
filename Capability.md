@@ -1,4 +1,7 @@
 Attaque rapide.
-Attaque chargé.
-Ultimate
-Bloquage (avec système d'endurance)
+
+Attaque chargé (laisser appuyé ?)
+
+Attaque spéciale ?
+
+Bloquage (système d'endurance qui se recharge que ou lentement sauf lorsque l'on bloque pas)
