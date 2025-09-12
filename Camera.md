@@ -1,3 +1,6 @@
-FPS + animations finish cinématique
+FPS / Regarde tout le temps l'adversaire
 
-Regarde tout le temps l'adversaire
+---
+
+Ajout possible
+animations finish cinématique
