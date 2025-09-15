@@ -1,7 +1,7 @@
 # Welcome to the KnightClub wiki!
 
 ## Global
-[GD](https://github.com/jolanValteau/KnightClub/wiki/GameDesign)
+[GD](https://github.com/jolanValteau/KnightClub/wiki/Game-Design)
 
 ## 3C
 [Character](https://github.com/jolanValteau/KnightClub/wiki/Character)
